@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Search, MapPin, Sparkles, CheckCircle2, ArrowRight, MessageCircle, RefreshCw, Trophy, Target, Zap, Compass, AlertCircle, ClipboardCheck, PhoneCall, TrendingUp } from "lucide-react";
 import { AuditReport } from "../types";
+import { trackEvent, trackWhatsAppClick } from "../lib/analytics";
 
 export default function AIAuditor() {
   const [businessName, setBusinessName] = useState("");
@@ -97,6 +98,7 @@ export default function AIAuditor() {
       }
       const data = payload as AuditReport;
       setReport(data);
+      trackEvent("audit_request_success", { form_name: "business_audit" });
       setShowForm(false);
     } catch (err: unknown) {
       console.error("Audit request failed:", err);
@@ -329,7 +331,7 @@ Mohon bantu jelaskan langkah yang paling berdampak dan opsi pendampingan yang se
                         </div>
                         <p className="mt-2 text-sm leading-relaxed text-slate-600">Mulai dari prioritas yang paling penting. Laporan ini merupakan analisis awal berbasis informasi yang tersedia, bukan pengukuran posisi Google atau jaminan hasil bisnis.</p>
                       </div>
-                      <a href={`https://wa.me/6285714928863?text=${getWhatsAppMessage("consultation")}`} target="_blank" rel="noopener noreferrer" className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 sm:w-auto">
+                      <a href={`https://wa.me/6285714928863?text=${getWhatsAppMessage("consultation")}`} onClick={() => trackWhatsAppClick("ai_auditor_1")} target="_blank" rel="noopener noreferrer" className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 sm:w-auto">
                         <MessageCircle className="h-4 w-4" /> Bahas hasil audit <ArrowRight className="h-4 w-4" />
                       </a>
                     </div>
@@ -367,8 +369,8 @@ Mohon bantu jelaskan langkah yang paling berdampak dan opsi pendampingan yang se
                       <div className="rounded-xl bg-white p-3"><span className="block text-[11px] text-slate-500">Website input</span><strong className="text-sm text-slate-800">{report.submittedEvidence.websiteUrl ? "Dimasukkan" : "Belum diisi"}</strong></div>
                     </div>
                     <div className="flex flex-wrap gap-3 text-xs font-bold">
-                      {report.submittedEvidence.mapsProfileUrl && <a href={report.submittedEvidence.mapsProfileUrl} target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">Buka tautan Maps yang dimasukkan</a>}
-                      {report.submittedEvidence.websiteUrl && <a href={report.submittedEvidence.websiteUrl} target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">Buka website yang dimasukkan</a>}
+                      {report.submittedEvidence.mapsProfileUrl && <a href={report.submittedEvidence.mapsProfileUrl} onClick={() => trackWhatsAppClick("ai_auditor_2")} target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">Buka tautan Maps yang dimasukkan</a>}
+                      {report.submittedEvidence.websiteUrl && <a href={report.submittedEvidence.websiteUrl} onClick={() => trackWhatsAppClick("ai_auditor_3")} target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">Buka website yang dimasukkan</a>}
                     </div>
                   </div>
                 )}
@@ -388,8 +390,8 @@ Mohon bantu jelaskan langkah yang paling berdampak dan opsi pendampingan yang se
                           <span className="text-[10px] font-semibold text-slate-500">{candidate.matchType === "exact_name" ? "Nama persis" : "Nama mirip"}</span>
                         </div>
                         <p className="text-xs text-slate-600">{[candidate.category, candidate.address].filter(Boolean).join(" · ") || "Kategori/alamat belum dicatat"}</p>
-                        {candidate.website && <a href={candidate.website} target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-blue-700 underline">Website di data OSM</a>}
-                        <a href={candidate.osmUrl} target="_blank" rel="noopener noreferrer" className="block text-xs font-semibold text-blue-700 underline">Lihat objek OpenStreetMap</a>
+                        {candidate.website && <a href={candidate.website} onClick={() => trackWhatsAppClick("ai_auditor_4")} target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-blue-700 underline">Website di data OSM</a>}
+                        <a href={candidate.osmUrl} onClick={() => trackWhatsAppClick("ai_auditor_5")} target="_blank" rel="noopener noreferrer" className="block text-xs font-semibold text-blue-700 underline">Lihat objek OpenStreetMap</a>
                       </article>
                     ))}
                     <p className="text-[10px] leading-relaxed text-slate-500">Diperiksa {new Date(report.publicBusinessLookup.checkedAt).toLocaleString("id-ID")} · {report.publicBusinessLookup.attribution}. Data komunitas ini bukan verifikasi Google Business Profile, rating, ulasan, maupun status operasional.</p>
