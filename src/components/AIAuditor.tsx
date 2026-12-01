@@ -98,7 +98,7 @@ export default function AIAuditor() {
       }
       const data = payload as AuditReport;
       setReport(data);
-      trackEvent("audit_request_success", { form_name: "business_audit" });
+      trackEvent("form_submit", { form_name: "business_audit", form_destination: "/api/audit" });
       setShowForm(false);
     } catch (err: unknown) {
       console.error("Audit request failed:", err);
