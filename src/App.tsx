@@ -1,4 +1,5 @@
 import { useState, createElement } from "react";
+import { trackWhatsAppClick } from "./lib/analytics";
 import {
   ArrowRight, ArrowUpRight, BarChart3, Check, ChevronDown, Compass,
   Globe2, MapPin, Megaphone, Menu, MessageCircle, Search, ShieldCheck,
@@ -7,22 +8,6 @@ import {
 
 const WA = "https://wa.me/6285714928863?text=";
 const waLink = (message: string) => WA + encodeURIComponent(message);
-
-declare global {
-  interface Window {
-    gtag?: (command: "event", eventName: string, eventParams: Record<string, string>) => void;
-  }
-}
-
-const trackWhatsAppClick = (ctaLocation: string) => {
-  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
-
-  window.gtag("event", "whatsapp_click", {
-    cta_location: ctaLocation,
-    link_domain: "wa.me",
-    page_path: window.location.pathname
-  });
-};
 
 const services = [
   {
