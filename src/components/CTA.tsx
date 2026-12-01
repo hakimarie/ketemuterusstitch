@@ -1,4 +1,5 @@
 import { MessageCircle, ArrowRight } from "lucide-react";
+import { trackWhatsAppClick } from "../lib/analytics";
 
 export default function CTA() {
   const openAudit = () => {
@@ -14,7 +15,7 @@ export default function CTA() {
           <p className="mt-4 max-w-2xl text-base leading-7 text-gray-600">Cek kondisi awal atau ceritakan kebutuhanmu lewat WhatsApp. Kita bahas langkah yang paling masuk akal untuk bisnismu.</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <button onClick={openAudit} className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-blue-700">Cek Bisnismu <ArrowRight className="h-4 w-4" /></button>
-            <a href="https://wa.me/6285714928863?text=Halo%20KetemuTerus%2C%20saya%20ingin%20diskusi%20tentang%20kebutuhan%20digital%20bisnis%20saya." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-200 bg-white px-6 py-3.5 text-sm font-semibold text-gray-700 hover:bg-gray-50"><MessageCircle className="h-4 w-4" /> Tanya via WhatsApp</a>
+            <a href="https://wa.me/6285714928863?text=Halo%20KetemuTerus%2C%20saya%20ingin%20diskusi%20tentang%20kebutuhan%20digital%20bisnis%20saya." onClick={() => trackWhatsAppClick("cta_section")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-200 bg-white px-6 py-3.5 text-sm font-semibold text-gray-700 hover:bg-gray-50"><MessageCircle className="h-4 w-4" /> Tanya via WhatsApp</a>
           </div>
         </div>
       </div>
