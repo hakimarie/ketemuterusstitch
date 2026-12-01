@@ -5,7 +5,7 @@ import {
   Store, Target, TrendingUp, Utensils, Workflow, X, Zap, Instagram, Music2
 } from "lucide-react";
 
-const WA = "https://wa.me/6281584229797?text=";
+const WA = "https://wa.me/6285714928863?text=";
 const waLink = (message: string) => WA + encodeURIComponent(message);
 
 declare global {
