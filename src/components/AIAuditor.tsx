@@ -238,7 +238,7 @@ Mohon bantu jelaskan langkah yang paling berdampak dan opsi pendampingan yang se
                   <span>{error}</span>
                 </div>
                 <a
-                  href={`https://wa.me/6281584229797?text=${encodeURIComponent(`Halo KetemuTerus, layanan audit otomatis sedang tidak tersedia. Saya ingin meminta audit manual dalam 1 hari kerja. Nama bisnis: ${businessName.trim() || "[isi nama bisnis]"}. Lokasi: ${location.trim() || "[isi lokasi]"}.`)}`}
+                  href={`https://wa.me/6285714928863?text=${encodeURIComponent(`Halo KetemuTerus, layanan audit otomatis sedang tidak tersedia. Saya ingin meminta audit manual dalam 1 hari kerja. Nama bisnis: ${businessName.trim() || "[isi nama bisnis]"}. Lokasi: ${location.trim() || "[isi lokasi]"}.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-3 inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-3 py-2 font-bold text-white hover:bg-emerald-700"
@@ -329,7 +329,7 @@ Mohon bantu jelaskan langkah yang paling berdampak dan opsi pendampingan yang se
                         </div>
                         <p className="mt-2 text-sm leading-relaxed text-slate-600">Mulai dari prioritas yang paling penting. Laporan ini merupakan analisis awal berbasis informasi yang tersedia, bukan pengukuran posisi Google atau jaminan hasil bisnis.</p>
                       </div>
-                      <a href={`https://wa.me/6281584229797?text=${getWhatsAppMessage("consultation")}`} target="_blank" rel="noopener noreferrer" className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 sm:w-auto">
+                      <a href={`https://wa.me/6285714928863?text=${getWhatsAppMessage("consultation")}`} target="_blank" rel="noopener noreferrer" className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 sm:w-auto">
                         <MessageCircle className="h-4 w-4" /> Bahas hasil audit <ArrowRight className="h-4 w-4" />
                       </a>
                     </div>
@@ -591,7 +591,7 @@ Mohon bantu jelaskan langkah yang paling berdampak dan opsi pendampingan yang se
                     <a
                       id="audit-whatsapp-cta"
                       data-cta-intent="consultation"
-                      href={`https://wa.me/6281584229797?text=${getWhatsAppMessage("consultation")}`}
+                      href={`https://wa.me/6285714928863?text=${getWhatsAppMessage("consultation")}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group block w-full min-w-0 rounded-lg bg-emerald-600 p-4 text-white transition hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-300"
@@ -603,7 +603,7 @@ Mohon bantu jelaskan langkah yang paling berdampak dan opsi pendampingan yang se
                     <a
                       id="audit-roadmap-cta"
                       data-cta-intent="roadmap"
-                      href={`https://wa.me/6281584229797?text=${getWhatsAppMessage("roadmap")}`}
+                      href={`https://wa.me/6285714928863?text=${getWhatsAppMessage("roadmap")}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group block w-full min-w-0 rounded-lg border border-slate-300 bg-white p-4 text-slate-700 transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-slate-400"
