@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { trackWhatsAppClick } from "../lib/analytics";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -17,7 +18,7 @@ import {
   X,
 } from "lucide-react";
 
-const WA = "https://wa.me/6281584229797?text=";
+const WA = "https://wa.me/6285714928863?text=";
 const consultationLink = WA + encodeURIComponent("Halo KetemuTerus, saya ingin konsultasi pembuatan website untuk bisnis saya.");
 
 const deliverables = [
@@ -121,7 +122,7 @@ export default function WebsiteUmkmPage() {
           <nav className="hidden items-center gap-5 xl:flex" aria-label="Navigasi utama">
             {navItems.map(([label, href]) => <a key={href} href={href} className="whitespace-nowrap text-sm font-medium text-slate-600 transition hover:text-blue-600">{label}</a>)}
           </nav>
-          <a href={consultationLink} target="_blank" rel="noreferrer" className="ml-auto hidden items-center gap-2 rounded-full bg-blue-600 px-5 py-3 text-sm font-bold text-white shadow-md shadow-blue-600/15 transition hover:-translate-y-0.5 hover:bg-blue-700 xl:inline-flex">
+          <a href={consultationLink} onClick={() => trackWhatsAppClick("website_service")} target="_blank" rel="noreferrer" className="ml-auto hidden items-center gap-2 rounded-full bg-blue-600 px-5 py-3 text-sm font-bold text-white shadow-md shadow-blue-600/15 transition hover:-translate-y-0.5 hover:bg-blue-700 xl:inline-flex">
             Konsultasi Bisnis <ArrowUpRight className="h-4 w-4" />
           </a>
           <button className="rounded-xl border border-slate-200 p-2.5 text-slate-700 xl:hidden" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Tutup menu" : "Buka menu"} aria-expanded={menuOpen}>
@@ -162,7 +163,7 @@ export default function WebsiteUmkmPage() {
                 Bangun pusat informasi digital yang membantu pelanggan mengenal bisnis, memahami produk atau layanan, dan mengambil langkah berikutnya. KetemuTerus membantu UMKM merancang website yang relevan dengan kebutuhan bisnis—bukan sekadar halaman online.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <a href={consultationLink} target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 text-sm font-bold text-white shadow-xl shadow-blue-600/20 transition hover:-translate-y-0.5 hover:bg-blue-700">
+                <a href={consultationLink} onClick={() => trackWhatsAppClick("website_service")} target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 text-sm font-bold text-white shadow-xl shadow-blue-600/20 transition hover:-translate-y-0.5 hover:bg-blue-700">
                   <MessageCircle className="h-5 w-5" /> Konsultasi via WhatsApp
                 </a>
                 <a href="#cakupan-website" className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-4 text-sm font-bold text-slate-700 transition hover:border-blue-300 hover:text-blue-700">
@@ -279,7 +280,7 @@ export default function WebsiteUmkmPage() {
               <h2 className="mt-3 text-3xl font-extrabold leading-tight sm:text-4xl">Siapkan website yang membantu pelanggan mengambil keputusan.</h2>
               <p className="mt-4 text-base leading-7 text-slate-300">Diskusikan tujuan, kebutuhan halaman, dan fungsi website bisnis Anda bersama KetemuTerus.</p>
             </div>
-            <a href={consultationLink} target="_blank" rel="noreferrer" className="inline-flex min-h-14 shrink-0 items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 text-sm font-bold text-white transition hover:bg-blue-500">
+            <a href={consultationLink} onClick={() => trackWhatsAppClick("website_service")} target="_blank" rel="noreferrer" className="inline-flex min-h-14 shrink-0 items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 text-sm font-bold text-white transition hover:bg-blue-500">
               <MessageCircle className="h-5 w-5" /> Konsultasi via WhatsApp <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>
