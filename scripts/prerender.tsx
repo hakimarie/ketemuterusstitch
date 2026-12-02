@@ -196,8 +196,28 @@ for (const route of routes) {
 const insightIndexHtml = render(<InsightIndexPage />);
 const insightIndexOutput = resolve(distPath, "insight", "index.html");
 await mkdir(dirname(insightIndexOutput), {recursive: true});
-await writeFile(insightIndexOutput, template.replace("<!--app-html-->", insightIndexHtml), "utf8");
-console.log(`Prerendered /insight/ (${insightIndexHtml.length.toLocaleString("en-US")} HTML characters).`);
+const insightIndexTitle = "Insight KetemuTerus — Panduan Pemasaran untuk UMKM";
+const insightIndexDescription = "Insight praktis tentang pemasaran digital, Google Ads, Local SEO, dan pertumbuhan untuk UMKM serta bisnis lokal di Indonesia.";
+const insightIndexUrl = "https://www.ketemuterus.biz.id/insight/";
+const insightIndexData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"Organization","@id":"https://www.ketemuterus.biz.id/#organization","name":"KetemuTerus","url":"https://www.ketemuterus.biz.id/"},
+    {"@type":"WebSite","@id":"https://www.ketemuterus.biz.id/#website","url":"https://www.ketemuterus.biz.id/","name":"KetemuTerus","inLanguage":"id-ID"},
+    {"@type":"CollectionPage","@id":insightIndexUrl+"#webpage","url":insightIndexUrl,"name":insightIndexTitle,"description":insightIndexDescription,"inLanguage":"id-ID","isPartOf":{"@id":"https://www.ketemuterus.biz.id/#website"}},
+    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://www.ketemuterus.biz.id/"},{"@type":"ListItem","position":2,"name":"Insight","item":insightIndexUrl}]}
+  ]
+};
+let insightIndexDocument = template.replace("<!--app-html-->", insightIndexHtml);
+insightIndexDocument = insightIndexDocument.replace("<title>KetemuTerus — Local Business Growth Partner</title>", `<title>${escapeHtml(insightIndexTitle)}</title>`);
+insightIndexDocument = insightIndexDocument.replace('content="KetemuTerus adalah mitra pertumbuhan digital untuk UMKM dan bisnis lokal di Indonesia. Tingkatkan visibilitas Google Search dan Maps, website, Google Ads, Meta Ads, serta otomasi pemasaran."', `content="${escapeHtml(insightIndexDescription)}"`);
+insightIndexDocument = insightIndexDocument.replace('<link rel="canonical" href="https://www.ketemuterus.biz.id/" />', `<link rel="canonical" href="${insightIndexUrl}" />`);
+insightIndexDocument = insightIndexDocument.replace('<meta property="og:url" content="https://www.ketemuterus.biz.id/" />', `<meta property="og:url" content="${insightIndexUrl}" />`);
+insightIndexDocument = insightIndexDocument.replace('<meta property="og:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta property="og:title" content="${escapeHtml(insightIndexTitle)}" />`);
+insightIndexDocument = insightIndexDocument.replace('<meta name="twitter:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta name="twitter:title" content="${escapeHtml(insightIndexTitle)}" />`);
+insightIndexDocument = replaceJsonLd(insightIndexDocument, insightIndexData);
+await writeFile(insightIndexOutput, insightIndexDocument, "utf8");
+console.log(`Prerendered /insight/ (${insightIndexDocument.length.toLocaleString("en-US")} HTML characters).`);
 
 const articleHtml = renderArticleRouteDocument(template, render(<RestaurantGoogleAdsArticlePage />));
 const articleOutput = resolve(distPath, restaurantGoogleAdsArticleMetadata.path.replace(/^\\/+/, ""), "index.html");
