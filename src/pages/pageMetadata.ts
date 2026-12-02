@@ -10,12 +10,12 @@ export const localSeoGoogleMapsMetadata = {
 
 export const websiteUmkmMetadata = {
   path: "/layanan/website-umkm/",
-  title: "Jasa Pembuatan Website UMKM untuk Bisnis Lokal | KetemuTerus",
-  description: "Jasa pembuatan website UMKM yang responsif, informatif, dan memiliki fondasi SEO. Bantu pelanggan mengenal bisnis dan menghubungi Anda.",
+  title: "Jasa Pembuatan Website UMKM & Bisnis Lokal | KetemuTerus",
+  description: "Jasa pembuatan website UMKM yang responsif, cepat, dan SEO-friendly. Struktur konten dan informasi bisnis disiapkan agar mudah dipahami pelanggan, mesin pencari, dan sistem AI.",
   url: "https://www.ketemuterus.biz.id/layanan/website-umkm/",
   pageName: "Jasa Pembuatan Website UMKM untuk Bisnis Lokal",
   serviceName: "Pembuatan Website UMKM",
-  serviceType: ["Website Development", "Business Website", "Landing Page Development", "Website Conversion Optimization"],
+  serviceType: ["Website Development", "Business Website", "Landing Page Development", "Website Conversion Optimization", "Technical SEO"],
 } as const;
 
 
