@@ -220,7 +220,7 @@ await writeFile(insightIndexOutput, insightIndexDocument, "utf8");
 console.log(`Prerendered /insight/ (${insightIndexDocument.length.toLocaleString("en-US")} HTML characters).`);
 
 const articleHtml = renderArticleRouteDocument(template, render(<RestaurantGoogleAdsArticlePage />));
-const articleOutput = resolve(distPath, restaurantGoogleAdsArticleMetadata.path.replace(/^\\/+/, ""), "index.html");
+const articleOutput = resolve(distPath, restaurantGoogleAdsArticleMetadata.path.replace(/^\/+/, ""), "index.html");
 await mkdir(dirname(articleOutput), {recursive: true});
 await writeFile(articleOutput, articleHtml, "utf8");
 console.log(`Prerendered ${restaurantGoogleAdsArticleMetadata.path} (${articleHtml.length.toLocaleString("en-US")} HTML characters).`);
