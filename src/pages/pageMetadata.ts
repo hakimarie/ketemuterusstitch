@@ -31,10 +31,10 @@ export const digitalAdvertisingMetadata = {
 
 export const growthAutomationMetadata = {
   path: "/layanan/growth-automation/",
-  title: "Growth Strategy & AI Automation untuk UMKM | KetemuTerus",
-  description: "Strategi growth, AI workflow, marketing automation, lead management, dan review management untuk membantu bisnis lokal bekerja lebih efisien.",
+  title: "Jasa AI Automation & Growth Strategy untuk UMKM | KetemuTerus",
+  description: "Jasa AI automation dan otomasi bisnis untuk UMKM. Rapikan lead management, follow-up pelanggan, workflow pemasaran, dan proses operasional dengan strategi growth yang terukur.",
   url: "https://www.ketemuterus.biz.id/layanan/growth-automation/",
-  pageName: "Growth Strategy dan Automation untuk Bisnis Lokal",
-  serviceName: "Growth Strategy dan Business Automation",
-  serviceType: ["Growth Strategy", "Marketing Automation", "AI Workflow Automation", "Lead Management", "Review Management"],
+  pageName: "Jasa AI Automation dan Growth Strategy untuk Bisnis Lokal",
+  serviceName: "AI Automation dan Growth Strategy",
+  serviceType: ["AI Workflow Automation", "Business Process Automation", "Lead Management", "Marketing Automation", "Growth Strategy", "Review Management"],
 } as const;
