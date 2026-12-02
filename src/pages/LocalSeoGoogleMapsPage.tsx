@@ -190,6 +190,31 @@ export default function LocalSeoGoogleMapsPage() {
           </div>
         </section>
 
+        <section className="bg-[#F7F9FC] py-16 sm:py-20">
+          <div className="mx-auto max-w-7xl px-5 sm:px-7 lg:px-8">
+            <SectionHeading
+              eyebrow="Cara kerja pencarian lokal"
+              title="Apa yang memengaruhi peringkat bisnis di Google Maps?"
+              description="Google menjelaskan tiga faktor utama untuk hasil lokal: relevansi, jarak, dan popularitas. Ketiganya membantu menjelaskan mengapa hasil pencarian dapat berbeda menurut kebutuhan dan lokasi pengguna."
+            />
+            <div className="mt-10 grid gap-5 md:grid-cols-3">
+              {[
+                ["Relevansi", "Seberapa sesuai profil bisnis dengan kata kunci dan kebutuhan yang dicari. Informasi kategori, layanan, deskripsi, dan website perlu akurat serta saling mendukung."],
+                ["Jarak", "Seberapa jauh lokasi bisnis dari lokasi pencari atau area yang disebutkan. Jarak bukan faktor yang bisa diubah lewat trik optimasi."],
+                ["Popularitas", "Seberapa dikenal bisnis, termasuk sinyal seperti ulasan dan informasi tentang bisnis di web. Bangun reputasi melalui pengalaman pelanggan yang nyata."]
+              ].map(([title, description]) => (
+                <article key={title} className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
+                  <h3 className="text-xl font-extrabold text-slate-950">{title}</h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-600">{description}</p>
+                </article>
+              ))}
+            </div>
+            <p className="mt-6 max-w-4xl text-xs leading-6 text-slate-500">
+              Catatan: optimasi membantu memperjelas relevansi dan kualitas informasi bisnis, tetapi tidak dapat menjamin posisi tertentu atau mengubah jarak fisik pencari terhadap lokasi bisnis.
+            </p>
+          </div>
+        </section>
+
         <section id="cakupan-layanan" className="scroll-mt-8 bg-[#F7F9FC] py-16 sm:py-20">
           <div className="mx-auto max-w-7xl px-5 sm:px-7 lg:px-8">
             <SectionHeading eyebrow="Cakupan layanan" title="Optimasi yang saling mendukung." description="Local SEO bukan satu tombol atau satu perubahan. Kami melihat elemen yang relevan dengan cara pelanggan menemukan, menilai, dan menghubungi bisnis." />
@@ -204,6 +229,31 @@ export default function LocalSeoGoogleMapsPage() {
                     </div>
                   </div>
                   <p className="mt-5 text-sm leading-7 text-slate-600">{description}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white py-16 sm:py-20">
+          <div className="mx-auto max-w-7xl px-5 sm:px-7 lg:px-8">
+            <SectionHeading
+              eyebrow="Hasil pekerjaan yang jelas"
+              title="Apa yang ditinjau dan disiapkan dalam optimasi Local SEO?"
+              description="Ruang lingkup akhir mengikuti kondisi aset dan kesepakatan kerja. Berikut contoh area audit dan rekomendasi yang dapat disiapkan untuk membantu bisnis menentukan langkah berikutnya."
+            />
+            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                ["Audit Google Business Profile", "Pemeriksaan kelengkapan nama, kategori, alamat atau area layanan, jam operasional, kontak, layanan, dan tautan."],
+                ["Pemetaan pencarian lokal", "Pemetaan istilah pencarian yang relevan dengan produk, layanan, kategori, dan area bisnis."],
+                ["Evaluasi website", "Tinjauan informasi layanan, halaman lokasi yang relevan, pengalaman mobile, tautan kontak, dan fondasi SEO teknis."],
+                ["Konsistensi informasi bisnis", "Pemeriksaan kesesuaian nama, alamat, nomor telepon, dan detail bisnis pada aset digital yang dapat diakses."],
+                ["Review management", "Rekomendasi alur meminta ulasan secara sukarela dan merespons masukan pelanggan secara profesional."],
+                ["Rencana prioritas", "Daftar tindakan berdasarkan dampak, urgensi, kesiapan aset, dan indikator yang dapat dipantau."]
+              ].map(([title, description]) => (
+                <article key={title} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+                  <h3 className="font-extrabold text-slate-950">{title}</h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-600">{description}</p>
                 </article>
               ))}
             </div>
@@ -242,6 +292,43 @@ export default function LocalSeoGoogleMapsPage() {
               <h3 className="mt-4 text-xl font-extrabold text-slate-950">Ulasan pelanggan harus tetap autentik.</h3>
               <p className="mt-3 text-sm leading-7 text-slate-600">Kami mendorong proses yang memudahkan pelanggan nyata memberikan ulasan secara sukarela. Tidak menggunakan ulasan palsu, pembelian rating, atau janji manipulasi reputasi.</p>
               <a href="/#case-studies" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-blue-700 hover:text-blue-800">Lihat studi kasus KetemuTerus <ArrowRight className="h-4 w-4" /></a>
+            </aside>
+          </div>
+        </section>
+
+        <section className="bg-[#F7F9FC] py-16 sm:py-20">
+          <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-7 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:px-8">
+            <div>
+              <SectionHeading
+                eyebrow="Fokus bisnis F&B"
+                title="Local SEO untuk restoran dan coffee shop"
+                description="Pelanggan sering mencari tempat makan atau coffee shop berdasarkan kategori dan lokasi. Informasi yang akurat membantu mereka menilai menu, suasana, jam operasional, lokasi, dan cara menghubungi bisnis sebelum berkunjung."
+              />
+              <ul className="mt-6 space-y-3">
+                {[
+                  "Pastikan kategori, jam buka, alamat, dan kontak bisnis selalu akurat.",
+                  "Tampilkan foto tempat, menu, dan produk yang aktual serta representatif.",
+                  "Jelaskan menu, layanan, dan keunikan bisnis melalui website atau halaman yang relevan.",
+                  "Ajak pelanggan yang benar-benar bertransaksi untuk memberikan ulasan secara sukarela."
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3 text-sm leading-7 text-slate-700">
+                    <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-emerald-600" />{item}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-7 flex flex-wrap gap-4 text-sm font-bold">
+                <a href="/#fnb" className="inline-flex items-center gap-2 text-blue-700 hover:text-blue-800">Lihat pendekatan untuk F&B <ArrowRight className="h-4 w-4" /></a>
+                <a href="/layanan/website-umkm/" className="inline-flex items-center gap-2 text-blue-700 hover:text-blue-800">Layanan website UMKM <ArrowRight className="h-4 w-4" /></a>
+              </div>
+            </div>
+            <aside className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
+              <h3 className="text-xl font-extrabold text-slate-950">Contoh pencarian yang relevan</h3>
+              <ul className="mt-5 space-y-3 text-sm text-slate-600">
+                {["coffee shop di sekitar saya", "restoran keluarga di [nama area]", "tempat sarapan dekat [landmark]", "barbershop terdekat"].map((query) => (
+                  <li key={query} className="rounded-xl bg-slate-50 px-4 py-3">“{query}”</li>
+                ))}
+              </ul>
+              <p className="mt-5 text-xs leading-6 text-slate-500">Contoh frasa pencarian, bukan janji bahwa bisnis akan muncul untuk setiap variasi kueri. Hasil dipengaruhi konteks lokasi dan faktor pencarian lokal.</p>
             </aside>
           </div>
         </section>
