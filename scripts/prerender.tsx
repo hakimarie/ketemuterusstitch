@@ -6,6 +6,8 @@ import App from "../src/App";
 import LocalSeoGoogleMapsPage from "../src/pages/LocalSeoGoogleMapsPage";
 import WebsiteUmkmPage from "../src/pages/WebsiteUmkmPage";
 import {DigitalAdvertisingPage, GrowthAutomationPage} from "../src/pages/GrowthServicesPages";
+import RestaurantGoogleAdsArticlePage, {restaurantGoogleAdsArticleMetadata} from "../src/pages/RestaurantGoogleAdsArticlePage";
+import InsightIndexPage from "../src/pages/InsightIndexPage";
 import {localSeoGoogleMapsMetadata, websiteUmkmMetadata, digitalAdvertisingMetadata, growthAutomationMetadata} from "../src/pages/pageMetadata";
 
 const distPath = resolve(process.cwd(), "dist");
@@ -109,6 +111,73 @@ function renderRouteDocument(source: string, appHtml: string, metadata: PageMeta
   return html;
 }
 
+
+function renderArticleRouteDocument(source: string, appHtml: string) {
+  const metadata = restaurantGoogleAdsArticleMetadata;
+  const safeTitle = escapeHtml(metadata.title);
+  const safeDescription = escapeHtml(metadata.description);
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.ketemuterus.biz.id/#organization",
+        name: "KetemuTerus",
+        url: "https://www.ketemuterus.biz.id/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.ketemuterus.biz.id/#website",
+        url: "https://www.ketemuterus.biz.id/",
+        name: "KetemuTerus",
+        inLanguage: "id-ID",
+        publisher: {"@id": "https://www.ketemuterus.biz.id/#organization"}
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${metadata.url}#webpage`,
+        url: metadata.url,
+        name: metadata.headline,
+        description: metadata.description,
+        inLanguage: "id-ID",
+        isPartOf: {"@id": "https://www.ketemuterus.biz.id/#website"},
+        mainEntity: {"@id": `${metadata.url}#article`}
+      },
+      {
+        "@type": "Article",
+        "@id": `${metadata.url}#article`,
+        headline: metadata.headline,
+        description: metadata.description,
+        mainEntityOfPage: {"@id": `${metadata.url}#webpage`},
+        author: {"@id": "https://www.ketemuterus.biz.id/#organization"},
+        publisher: {"@id": "https://www.ketemuterus.biz.id/#organization"},
+        datePublished: metadata.date,
+        dateModified: metadata.date,
+        inLanguage: "id-ID"
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {"@type": "ListItem", position: 1, name: "Beranda", item: "https://www.ketemuterus.biz.id/"},
+          {"@type": "ListItem", position: 2, name: "Insight", item: "https://www.ketemuterus.biz.id/insight/"},
+          {"@type": "ListItem", position: 3, name: metadata.headline, item: metadata.url}
+        ]
+      }
+    ]
+  };
+  let html = source.replace("<!--app-html-->", appHtml);
+  html = html.replace("<title>KetemuTerus — Local Business Growth Partner</title>", `<title>${safeTitle}</title>`);
+  html = html.replace('content="KetemuTerus adalah mitra pertumbuhan digital untuk UMKM dan bisnis lokal di Indonesia. Tingkatkan visibilitas Google Search dan Maps, website, Google Ads, Meta Ads, serta otomasi pemasaran."', `content="${safeDescription}"`);
+  html = html.replace('<link rel="canonical" href="https://www.ketemuterus.biz.id/" />', `<link rel="canonical" href="${metadata.url}" />`);
+  html = html.replace('<meta property="og:url" content="https://www.ketemuterus.biz.id/" />', `<meta property="og:url" content="${metadata.url}" />`);
+  html = html.replace('<meta property="og:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta property="og:title" content="${safeTitle}" />`);
+  html = html.replace('<meta name="twitter:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta name="twitter:title" content="${safeTitle}" />`);
+  html = html.replace('content="Partner pertumbuhan digital untuk UMKM dan bisnis lokal. Bangun visibilitas, kepercayaan, dan pertumbuhan dengan strategi yang sesuai kebutuhan bisnis."', `content="${safeDescription}"`);
+  html = html.replace('content="Mitra pertumbuhan digital untuk UMKM dan bisnis lokal di Indonesia."', `content="${safeDescription}"`);
+  html = replaceJsonLd(html, structuredData);
+  return html;
+}
+
 const routes = [
   {metadata: localSeoGoogleMapsMetadata, element: <LocalSeoGoogleMapsPage />},
   {metadata: websiteUmkmMetadata, element: <WebsiteUmkmPage />},
@@ -123,3 +192,15 @@ for (const route of routes) {
   await writeFile(routeOutput, routeHtml, "utf8");
   console.log(`Prerendered ${route.metadata.path} (${routeHtml.length.toLocaleString("en-US")} HTML characters).`);
 }
+
+const insightIndexHtml = render(<InsightIndexPage />);
+const insightIndexOutput = resolve(distPath, "insight", "index.html");
+await mkdir(dirname(insightIndexOutput), {recursive: true});
+await writeFile(insightIndexOutput, template.replace("<!--app-html-->", insightIndexHtml), "utf8");
+console.log(`Prerendered /insight/ (${insightIndexHtml.length.toLocaleString("en-US")} HTML characters).`);
+
+const articleHtml = renderArticleRouteDocument(template, render(<RestaurantGoogleAdsArticlePage />));
+const articleOutput = resolve(distPath, restaurantGoogleAdsArticleMetadata.path.replace(/^\\/+/, ""), "index.html");
+await mkdir(dirname(articleOutput), {recursive: true});
+await writeFile(articleOutput, articleHtml, "utf8");
+console.log(`Prerendered ${restaurantGoogleAdsArticleMetadata.path} (${articleHtml.length.toLocaleString("en-US")} HTML characters).`);
