@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { ArrowLeft, ArrowUpRight, CalendarDays, Clock3, MapPin, Search } from "lucide-react";
 
 export const restaurantGoogleAdsArticleMetadata = {
@@ -16,7 +17,7 @@ const sourceLinks = [
   { label: "Google Ads Help: aset iklan", url: "https://support.google.com/google-ads/answer/7331111?hl=id" },
 ];
 
-function ArticleSection({ title, children }: { title: string; children: React.ReactNode }) {
+function ArticleSection({ title, children }: { title: string; children: ReactNode }) {
   return <section className="mt-12"><h2 className="text-2xl font-extrabold tracking-tight text-slate-950 sm:text-3xl">{title}</h2><div className="article-copy mt-5 space-y-5 text-base leading-8 text-slate-700">{children}</div></section>;
 }
 
