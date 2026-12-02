@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { ArrowLeft, ArrowUpRight, CalendarDays, Clock3, Search } from "lucide-react";
 
 export const restaurantGoogleAdsArticleMetadata = {
@@ -9,7 +10,7 @@ export const restaurantGoogleAdsArticleMetadata = {
   "date": "2026-12-02"
 } as const;
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+function Section({ title, children }: { title: string; children: ReactNode }) {
   return <section className="mt-10">
     <h2 className="text-2xl font-extrabold tracking-tight text-slate-950 sm:text-3xl">{title}</h2>
     <div className="article-copy mt-4 space-y-4 text-base leading-7 text-slate-700">{children}</div>
