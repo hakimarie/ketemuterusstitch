@@ -116,6 +116,7 @@ export default function App() {
     ["Cara Kerja", "#process"],
     ["Untuk F&B", "#fnb"],
     ["Studi Kasus", "#case-studies"],
+    ["Insight", "/insight/"],
     ["Tentang Kami", "#approach"],
     ["FAQ", "#faq"]
   ];
