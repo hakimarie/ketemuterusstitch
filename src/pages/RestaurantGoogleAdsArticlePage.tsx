@@ -31,7 +31,7 @@ export default function RestaurantGoogleAdsArticlePage() {
         <header className="mt-8 border-b border-slate-200 pb-8">
           <p className="inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-blue-700"><Search className="h-3.5 w-3.5"/> Insight bisnis F&B</p>
           <h1 className="mt-5 text-4xl font-extrabold leading-[1.12] tracking-[-0.04em] text-slate-950 sm:text-5xl">{restaurantGoogleAdsArticleMetadata.headline}</h1>
-          <p className="mt-5 text-lg leading-8 text-slate-600">Punya restoran atau coffee shop dan sedang mempertimbangkan iklan Google? Jawabannya bukan selalu “iya”. Cek dulu tiga hal sederhana sebelum mengeluarkan budget.</p>
+          <p className="mt-5 text-lg leading-8 text-slate-600">Lagi kepikiran pasang Google Ads untuk restoran atau coffee shop? Sebelum keluar uang untuk iklan, cek dulu apakah bisnisnya memang sudah siap dan apa yang ingin dicapai.</p>
           <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-500"><span className="inline-flex items-center gap-1.5"><CalendarDays className="h-4 w-4"/>2 Desember 2026</span><span className="inline-flex items-center gap-1.5"><Clock3 className="h-4 w-4"/>3 menit baca</span></div>
         </header>
 
@@ -42,35 +42,35 @@ export default function RestaurantGoogleAdsArticlePage() {
 
         <Section title="1. Apakah calon pelanggan sedang mencarimu?">
           <p>Bayangkan seseorang mengetik “coffee shop dekat sini”, “restoran keluarga di Kemang”, atau “tempat brunch Jakarta Selatan”. Orang itu kemungkinan sedang punya kebutuhan dan mencari pilihan.</p>
-          <p>Di momen seperti inilah iklan Google Search bisa membantu bisnismu muncul. Tapi jangan asal menargetkan semua kata kunci. Kalau tokomu tidak menyediakan menu keluarga, misalnya, jangan membayar klik dari orang yang mencari restoran keluarga.</p>
-          <p>Mulailah dari pencarian yang benar-benar sesuai dengan menu, lokasi, dan keunggulan tempatmu.</p>
+          <p>Di momen seperti ini, iklan Google Search bisa membantu bisnismu tampil di hasil pencarian. Tapi kata kuncinya harus cocok. Kalau coffee shop-mu di Depok dikenal dengan kopi susu dan tempat untuk bekerja, misalnya, pencarian seputar coffee shop di Depok atau tempat ngopi untuk kerja lebih masuk akal daripada membayar klik dari orang yang mencari restoran keluarga di Kemang.</p>
+          <p>Intinya, pilih pencarian yang sesuai dengan menu, lokasi, dan alasan pelanggan datang ke tempatmu. Tidak perlu mengejar semua kata kunci.</p>
         </Section>
 
         <Section title="2. Jangan tertipu angka omzet">
           <p>Misalnya satu pesanan bernilai Rp100.000. Setelah dikurangi bahan baku dan biaya variabel, uang yang tersisa untuk menutup biaya lain ternyata hanya Rp45.000.</p>
-          <p>Artinya, jangan menganggap biaya iklan Rp50.000 untuk mendapatkan pesanan itu sudah menguntungkan hanya karena omzetnya Rp100.000. Hitung dulu margin yang benar-benar tersisa, lalu tentukan batas biaya untuk mendapatkan pelanggan.</p>
+          <p>Jadi, biaya iklan Rp50.000 untuk mendapatkan pesanan itu belum tentu masuk akal, meskipun omzetnya Rp100.000. Hitung uang yang benar-benar tersisa dari pesanan, lalu tentukan batas biaya yang sanggup dikeluarkan untuk mendapatkan pelanggan.</p>
           <p>Angka di atas hanya contoh sederhana, bukan patokan semua restoran. Setiap bisnis punya struktur biaya berbeda.</p>
         </Section>
 
         <Section title="3. Toko sudah siap menerima pelanggan?">
-          <p>Iklan bisa mendatangkan lebih banyak telepon, chat, permintaan arah, atau kunjungan ke website. Tapi apa jadinya kalau nomor WhatsApp tidak aktif, jam buka di Google salah, menu belum diperbarui, atau staf kewalahan menjawab reservasi?</p>
-          <p>Sebelum beriklan, pastikan alamat, jam operasional, menu, harga, foto, dan kontak mudah ditemukan serta benar. Pastikan juga tim tahu siapa yang menangani pertanyaan dan reservasi yang masuk.</p>
+          <p>Iklan bisa membuat lebih banyak orang menelepon, mengirim chat, meminta petunjuk arah, atau membuka website. Tapi kalau nomor WhatsApp tidak aktif, jam buka di Google salah, menu belum diperbarui, atau staf kewalahan menjawab reservasi, peluang itu bisa terlewat.</p>
+          <p>Sebelum mulai, cek lagi alamat, jam operasional, menu, harga, foto, dan nomor kontak. Pastikan juga ada orang yang bertugas menjawab pertanyaan dan menangani reservasi. Hal-hal sederhana ini sering luput saat pemilik bisnis terlalu fokus mengatur budget iklan.</p>
         </Section>
 
         <Section title="Kapan sebaiknya jangan pasang iklan dulu?">
           <ul className="list-disc space-y-2 pl-6">
-            <li>Informasi lokasi, menu, dan jam buka masih berantakan.</li>
+            <li>Informasi lokasi, menu, dan jam buka masih belum benar.</li>
             <li>Belum tahu berapa keuntungan yang tersisa dari setiap pesanan.</li>
             <li>Belum siap menangani telepon, chat, atau reservasi tambahan.</li>
-            <li>Belum punya cara mencatat apakah iklan menghasilkan pelanggan sungguhan.</li>
+            <li>Belum punya cara untuk mengetahui apakah iklan menghasilkan pelanggan sungguhan.</li>
           </ul>
-          <p>Bereskan hal-hal tersebut lebih dulu. Tidak ada gunanya membayar lebih banyak orang untuk datang jika bisnis belum siap melayani mereka.</p>
+          <p>Bereskan yang mendasar lebih dulu. Menambah jumlah orang yang melihat bisnis belum tentu membantu kalau informasi yang mereka temukan keliru atau tim belum siap melayani.</p>
         </Section>
 
         <section className="mt-12 rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-blue-700">Sebelum mulai</p>
           <h2 className="mt-3 text-2xl font-extrabold leading-tight text-slate-950">Mulai dari tes kecil. Ukur hasilnya. Baru tambah budget.</h2>
-          <p className="mt-3 text-base leading-7 text-slate-700">Catat bukan cuma jumlah klik, tetapi juga telepon, chat, reservasi, dan pesanan yang benar-benar terjadi. Dari situ kamu bisa menilai apakah Google Ads membantu bisnis atau justru menghabiskan anggaran.</p>
+          <p className="mt-3 text-base leading-7 text-slate-700">Jangan berhenti di angka klik. Catat juga berapa orang yang menelepon, chat, membuat reservasi, atau benar-benar memesan. Interaksi iklan belum otomatis berarti ada pelanggan yang datang. Supaya penilaiannya lebih masuk akal, siapkan pencatatan atau tracking yang bisa menghubungkan iklan dengan hasil bisnis.</p>
           <a href="/layanan/digital-advertising/" className="mt-6 inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-3 text-sm font-bold text-white hover:bg-blue-700">Lihat layanan Digital Advertising <ArrowUpRight className="h-4 w-4"/></a>
         </section>
 
