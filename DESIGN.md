@@ -61,9 +61,12 @@ components:
   card:
     backgroundColor: "{colors.background}"
     textColor: "{colors.foreground}"
-    borderColor: "{colors.border}"
     rounded: "{rounded.lg}"
     padding: 24px
+  divider-rule:
+    backgroundColor: "{colors.border}"
+    height: 1px
+    width: 100%
   secondary-text:
     textColor: "{colors.muted}"
   accent-highlight:
