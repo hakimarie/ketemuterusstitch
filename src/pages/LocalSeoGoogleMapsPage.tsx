@@ -70,6 +70,10 @@ const faqs = [
     answer: "Tidak ada waktu hasil yang berlaku untuk semua bisnis. Kondisi awal profil, persaingan, lokasi, kategori, kualitas informasi, dan perubahan algoritma dapat memengaruhi perkembangan. Karena itu, prioritas dan indikator evaluasi perlu ditetapkan berdasarkan kondisi bisnis.",
   },
   {
+    question: "Apakah jasa SEO Google Maps cocok untuk UKM yang belum memiliki website?",
+    answer: "Ya. UKM dapat memulai dari Google Business Profile jika memenuhi syarat untuk memiliki profil. Website bukan syarat mutlak, tetapi dapat menjadi aset pendukung untuk menjelaskan layanan, area operasional, dan informasi bisnis secara lebih lengkap.",
+  },
+  {
     question: "Apakah layanan ini hanya untuk restoran dan coffee shop?",
     answer: "F&B merupakan salah satu fokus KetemuTerus, tetapi pendekatan visibilitas lokal juga relevan untuk berbagai bisnis lokal seperti barbershop, salon, retail, dan penyedia jasa. Strateginya disesuaikan dengan karakter masing-masing bisnis.",
   },
@@ -141,13 +145,13 @@ export default function LocalSeoGoogleMapsPage() {
           <div className="relative mx-auto max-w-7xl px-5 sm:px-7 lg:px-8">
             <div className="max-w-4xl">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-white/80 px-4 py-2 text-xs font-bold tracking-wide text-blue-700 shadow-sm">
-                <span className="h-2 w-2 rounded-full bg-emerald-500" /> LOCAL BUSINESS VISIBILITY
+                <span className="h-2 w-2 rounded-full bg-emerald-500" /> JASA SEO GOOGLE MAPS & LOCAL SEO
               </div>
               <h1 className="text-[2.1rem] font-extrabold leading-[1.12] tracking-[-0.045em] text-slate-950 sm:text-5xl lg:text-[3.65rem]">
-                Jasa Local SEO & Optimasi Google Maps untuk Bisnis Lokal
+                Jasa SEO Google Maps untuk UMKM dan Bisnis Lokal
               </h1>
               <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-                Bantu calon pelanggan menemukan dan memahami bisnis Anda saat mencari produk atau layanan di sekitar mereka. KetemuTerus membantu UMKM membangun visibilitas lokal melalui Google Business Profile, Google Maps, Local SEO, dan pengelolaan ulasan.
+                Butuh jasa SEO Google Maps untuk membantu bisnis lebih mudah ditemukan saat calon pelanggan mencari produk atau layanan di sekitar mereka? KetemuTerus membantu UMKM dan bisnis lokal memperkuat visibilitas pencarian melalui optimasi Google Business Profile, Google Maps, website, dan pengelolaan ulasan. Layanan jasa Local SEO untuk UKM ini dimulai dari kondisi bisnis, area layanan, dan kebutuhan pelanggan—bukan janji peringkat tertentu.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a href={consultationLink} onClick={() => trackWhatsAppClick("local_seo_service")} target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 text-sm font-bold text-white shadow-xl shadow-blue-600/20 transition hover:-translate-y-0.5 hover:bg-blue-700">
@@ -238,7 +242,7 @@ export default function LocalSeoGoogleMapsPage() {
         <section className="bg-white py-16 sm:py-20">
           <div className="mx-auto max-w-7xl px-5 sm:px-7 lg:px-8">
             <SectionHeading
-              eyebrow="Hasil pekerjaan yang jelas"
+              eyebrow="Ruang lingkup jasa SEO Google Maps"
               title="Apa yang ditinjau dan disiapkan dalam optimasi Local SEO?"
               description="Ruang lingkup akhir mengikuti kondisi aset dan kesepakatan kerja. Berikut contoh area audit dan rekomendasi yang dapat disiapkan untuk membantu bisnis menentukan langkah berikutnya."
             />
