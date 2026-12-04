@@ -47,13 +47,6 @@ spacing:
   lg: 24px
   xl: 32px
   2xl: 48px
-motion:
-  fast:
-    duration: 150ms
-    timingFunction: ease-out
-  standard:
-    duration: 220ms
-    timingFunction: ease-in-out
 components:
   button-primary:
     backgroundColor: "{colors.primary}"
@@ -68,8 +61,14 @@ components:
   card:
     backgroundColor: "{colors.background}"
     textColor: "{colors.foreground}"
+    borderColor: "{colors.border}"
     rounded: "{rounded.lg}"
     padding: 24px
+  secondary-text:
+    textColor: "{colors.muted}"
+  accent-highlight:
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.foreground}"
 ---
 
 ## Overview
@@ -108,7 +107,7 @@ Use the shared radius scale: small for controls, medium for buttons and compact 
 
 ## Motion & Micro-interaction
 
-Motion should clarify state changes and provide feedback. Use the fast and standard timing tokens. Respect reduced-motion preferences; never make essential content depend on animation. Avoid perpetual motion on primary content.
+Motion should clarify state changes and provide feedback. Use short, consistent transitions: approximately 150ms for immediate feedback and 220ms for standard state changes, with ease-out or ease-in-out timing. These values are implementation guidance, not exported design tokens. Respect reduced-motion preferences; never make essential content depend on animation. Avoid perpetual motion on primary content.
 
 ## Voice & Content Strategy
 
