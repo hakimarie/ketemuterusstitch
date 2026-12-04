@@ -1,10 +1,10 @@
 export const localSeoGoogleMapsMetadata = {
   path: "/layanan/local-seo-google-maps/",
-  title: "Jasa Local SEO & Optimasi Google Maps untuk UMKM | KetemuTerus",
-  description: "Jasa Local SEO untuk UMKM dan bisnis lokal. Optimasi Google Maps, Google Business Profile, informasi bisnis, dan ulasan untuk memperkuat visibilitas pencarian lokal.",
+  title: "Jasa SEO Google Maps untuk UMKM | Local SEO KetemuTerus",
+  description: "Butuh jasa SEO Google Maps untuk UMKM? KetemuTerus membantu optimasi Google Business Profile, Maps, website, dan ulasan agar bisnis lebih mudah ditemukan.",
   url: "https://www.ketemuterus.biz.id/layanan/local-seo-google-maps/",
-  pageName: "Jasa Local SEO & Optimasi Google Maps untuk Bisnis Lokal",
-  serviceName: "Local SEO dan Optimasi Google Maps",
+  pageName: "Jasa SEO Google Maps untuk UMKM dan Bisnis Lokal",
+  serviceName: "Jasa SEO Google Maps dan Local SEO untuk UMKM",
   serviceType: ["Local SEO", "Google Business Profile Optimization", "Google Maps Optimization", "Review Management"],
 } as const;
 
