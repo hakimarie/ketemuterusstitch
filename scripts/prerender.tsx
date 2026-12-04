@@ -104,6 +104,7 @@ function renderRouteDocument(source: string, appHtml: string, metadata: PageMeta
   html = html.replace('<link rel="canonical" href="https://www.ketemuterus.biz.id/" />', `<link rel="canonical" href="${url}" />`);
   html = html.replace('<meta property="og:url" content="https://www.ketemuterus.biz.id/" />', `<meta property="og:url" content="${url}" />`);
   html = html.replace('<meta property="og:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta property="og:title" content="${safeTitle}" />`);
+  html = html.replace('<meta property="og:type" content="website" />', '<meta property="og:type" content="article" />');
   html = html.replace('<meta name="twitter:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta name="twitter:title" content="${safeTitle}" />`);
   html = html.replace('content="Partner pertumbuhan digital untuk UMKM dan bisnis lokal. Bangun visibilitas, kepercayaan, dan pertumbuhan dengan strategi yang sesuai kebutuhan bisnis."', `content="${safeDescription}"`);
   html = html.replace('content="Mitra pertumbuhan digital untuk UMKM dan bisnis lokal di Indonesia."', `content="${safeDescription}"`);
@@ -214,7 +215,9 @@ insightIndexDocument = insightIndexDocument.replace('content="KetemuTerus adalah
 insightIndexDocument = insightIndexDocument.replace('<link rel="canonical" href="https://www.ketemuterus.biz.id/" />', `<link rel="canonical" href="${insightIndexUrl}" />`);
 insightIndexDocument = insightIndexDocument.replace('<meta property="og:url" content="https://www.ketemuterus.biz.id/" />', `<meta property="og:url" content="${insightIndexUrl}" />`);
 insightIndexDocument = insightIndexDocument.replace('<meta property="og:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta property="og:title" content="${escapeHtml(insightIndexTitle)}" />`);
+insightIndexDocument = insightIndexDocument.replace('<meta property="og:description" content="Partner pertumbuhan digital untuk UMKM dan bisnis lokal. Bangun visibilitas, kepercayaan, dan pertumbuhan dengan strategi yang sesuai kebutuhan bisnis." />', `<meta property="og:description" content="${escapeHtml(insightIndexDescription)}" />`);
 insightIndexDocument = insightIndexDocument.replace('<meta name="twitter:title" content="KetemuTerus — Local Business Growth Partner" />', `<meta name="twitter:title" content="${escapeHtml(insightIndexTitle)}" />`);
+insightIndexDocument = insightIndexDocument.replace('<meta name="twitter:description" content="Mitra pertumbuhan digital untuk UMKM dan bisnis lokal di Indonesia." />', `<meta name="twitter:description" content="${escapeHtml(insightIndexDescription)}" />`);
 insightIndexDocument = replaceJsonLd(insightIndexDocument, insightIndexData);
 await writeFile(insightIndexOutput, insightIndexDocument, "utf8");
 console.log(`Prerendered /insight/ (${insightIndexDocument.length.toLocaleString("en-US")} HTML characters).`);
