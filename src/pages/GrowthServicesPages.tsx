@@ -56,43 +56,42 @@ const advertising: PageConfig = {
 };
 
 const growth: PageConfig = {
-  eyebrow:"GROWTH & AUTOMATION",
-  title:"Strategi Growth dan AI Automation untuk Operasional Bisnis yang Lebih Efisien",
-  intro:"KetemuTerus membantu bisnis lokal merapikan aktivitas pemasaran dan alur kerja melalui strategi pertumbuhan, pengelolaan leads, otomasi proses, dan pemanfaatan AI secara terukur. Teknologi dipilih untuk menyelesaikan hambatan nyata—bukan sekadar mengikuti tren.",
-  focus:"Pertumbuhan yang sehat membutuhkan proses yang konsisten, data yang berguna, dan pekerjaan berulang yang lebih efisien.",
+  eyebrow:"AI AUTOMATION",
+  title:"Jasa AI Automation untuk Bisnis: Otomatisasi Workflow dan Operasional",
+  intro:"KetemuTerus membantu bisnis mengurangi pekerjaan manual melalui AI workflow automation dan integrasi proses kerja. Mulai dari pengelolaan leads, pemrosesan informasi, hingga tindak lanjut rutin—setiap alur dirancang berdasarkan kebutuhan dan kontrol bisnis.",
+  focus:"Otomatisasi yang tepat membuat pekerjaan rutin lebih konsisten tanpa mengambil alih kendali tim.",
   benefits:[
-    {icon:Workflow,title:"Proses lebih rapi",description:"Petakan perjalanan pelanggan dan alur kerja agar aktivitas penting tidak tercecer di banyak kanal."},
-    {icon:Zap,title:"Kurangi pekerjaan berulang",description:"Identifikasi tugas rutin yang layak diotomasi tanpa menghilangkan kontrol manusia pada keputusan penting."},
-    {icon:Target,title:"Follow-up lebih konsisten",description:"Bantu tim mengelola pertanyaan, prospek, dan tindak lanjut berdasarkan prioritas yang jelas."},
-    {icon:ShieldCheck,title:"Kontrol tetap di tangan bisnis",description:"Akses, persetujuan, privasi data, dan batas otomasi dirancang sesuai kebutuhan operasional."}
+    {icon:Workflow,title:"Workflow lebih terstruktur",description:"Petakan proses dari awal hingga akhir agar tugas, informasi, dan tanggung jawab tidak tercecer."},
+    {icon:Zap,title:"Kurangi pekerjaan manual",description:"Otomasi tugas berulang yang menyita waktu, dengan aturan dan titik pemeriksaan yang jelas."},
+    {icon:Target,title:"Tindak lanjut lebih konsisten",description:"Bantu tim mencatat, mengelompokkan, dan memprioritaskan leads agar peluang tidak terlewat."},
+    {icon:ShieldCheck,title:"Kontrol tetap di tangan tim",description:"Atur akses, persetujuan, penggunaan data, dan eskalasi ke manusia untuk keputusan penting."}
   ],
   scope:[
-    {icon:Sparkles,title:"AI workflow & automation",description:"Rancang alur berbantuan AI untuk merangkum informasi, mengelompokkan permintaan, menyiapkan draft, dan mendukung pekerjaan rutin."},
-    {icon:GitBranch,title:"Lead management",description:"Susun alur pencatatan, klasifikasi, distribusi, dan tindak lanjut prospek dari kanal pemasaran."},
-    {icon:MessageCircle,title:"Customer communication",description:"Bantu menata respons awal, template komunikasi, dan pengalihan ke staf ketika membutuhkan penanganan manusia."},
-    {icon:Star,title:"Review management",description:"Bangun proses permintaan ulasan yang etis, pemantauan masukan, dan respons yang konsisten tanpa ulasan palsu."},
-    {icon:Smartphone,title:"Social media operations",description:"Perencanaan konten, kalender publikasi, alur persetujuan, dan pengelolaan aktivitas media sosial."},
-    {icon:BarChart3,title:"Growth strategy & analytics",description:"Tentukan prioritas eksperimen dan indikator kinerja dari visibilitas, leads, konversi, hingga retensi."}
+    {icon:Sparkles,title:"AI Workflow Automation",description:"Rancang workflow berbantuan AI untuk merangkum dokumen, mengolah informasi, mengklasifikasikan permintaan, dan menyiapkan output kerja rutin."},
+    {icon:GitBranch,title:"Lead Management Automation",description:"Otomatisasi pencatatan, klasifikasi, distribusi, dan pengingat tindak lanjut prospek dari kanal pemasaran."},
+    {icon:Settings2,title:"Business Process Automation",description:"Hubungkan tahapan kerja dan aturan operasional agar perpindahan tugas, notifikasi, serta pembaruan status berjalan lebih konsisten."},
+    {icon:Bot,title:"AI-Assisted Operations",description:"Gunakan AI untuk membantu pencarian informasi, penyusunan draft, dan dukungan keputusan rutin dengan pemeriksaan manusia sesuai risikonya."},
+    {icon:BarChart3,title:"Growth Strategy & Analytics",description:"Tentukan prioritas perbaikan dan indikator kinerja seperti waktu proses, kecepatan follow-up, tingkat kesalahan, dan konversi."}
   ],
   steps:[
-    ["01","Petakan proses saat ini","Pahami bagaimana leads masuk, siapa yang menangani, tools yang digunakan, dan titik proses yang sering terhambat."],
-    ["02","Pilih peluang berdampak","Prioritaskan otomasi berdasarkan frekuensi, waktu yang dihemat, risiko kesalahan, dan kemudahan implementasi."],
-    ["03","Rancang dan uji workflow","Buat alur, aturan, integrasi, dan titik persetujuan. Uji dengan skenario nyata sebelum digunakan lebih luas."],
-    ["04","Pantau dan perbaiki","Evaluasi keandalan, kualitas output, adopsi tim, dan dampak operasional. Perbaiki alur saat kebutuhan berubah."]
+    ["01","Petakan proses saat ini","Pahami alur kerja, sumber informasi, tools yang digunakan, pekerjaan berulang, dan titik hambatan."],
+    ["02","Pilih peluang otomasi","Prioritaskan proses berdasarkan frekuensi, waktu yang dapat dihemat, dampak, risiko, dan kesiapan integrasi."],
+    ["03","Rancang dan uji workflow","Susun aturan, integrasi, penggunaan AI, dan titik persetujuan. Uji dengan skenario nyata sebelum digunakan lebih luas."],
+    ["04","Pantau dan tingkatkan","Evaluasi keandalan, kualitas output, adopsi tim, serta dampak operasional; lalu perbaiki alur berdasarkan data."]
   ],
-  audiences:["UMKM dengan volume pertanyaan pelanggan yang rutin","Bisnis F&B yang mengelola ulasan dan komunikasi","Tim pemasaran yang menangani banyak kanal","Bisnis yang ingin menata proses sebelum menambah kapasitas"],
+  audiences:["UMKM dengan proses administrasi atau tindak lanjut yang berulang","Bisnis yang menerima leads dari beberapa kanal","Tim operasional yang memindahkan data antar-aplikasi","Bisnis yang ingin meningkatkan kapasitas tanpa menambah pekerjaan manual"],
   faqs:[
-    ["Apa yang dimaksud Growth & Automation?","Gabungan strategi pertumbuhan dan perbaikan proses menggunakan workflow, integrasi, serta otomasi yang relevan dengan aktivitas bisnis."],
-    ["Apakah semua proses harus menggunakan AI?","Tidak. Proses sederhana sering lebih baik diselesaikan dengan aturan atau integrasi biasa. AI digunakan ketika kemampuan memahami atau mengolah informasi memberi manfaat nyata."],
-    ["Bisakah otomasi menangani semua chat pelanggan?","Tidak disarankan untuk semua situasi. Alur dapat membantu respons awal dan klasifikasi, tetapi kasus sensitif, komplain kompleks, atau keputusan penting perlu dialihkan ke manusia."],
-    ["Apakah KetemuTerus membuat chatbot?","Kebutuhan komunikasi otomatis dapat dievaluasi, tetapi solusi tidak selalu berupa chatbot. Pilihan bisa berupa notifikasi, integrasi, routing leads, atau workflow internal."],
-    ["Apakah data bisnis aman ketika menggunakan AI?","Pemilihan tools, jenis data, hak akses, dan kebijakan penyimpanan harus ditinjau sebelum implementasi. Data sensitif tidak boleh dikirim ke layanan tanpa dasar dan kontrol yang sesuai."],
-    ["Bagaimana mengukur keberhasilan otomasi?","Indikator dapat mencakup waktu proses, jumlah tugas manual, kecepatan tindak lanjut, tingkat kesalahan, dan konsistensi layanan."]
+    ["Apa itu AI Automation untuk bisnis?","AI Automation menggabungkan workflow, integrasi aplikasi, dan kemampuan AI untuk membantu menjalankan tugas tertentu secara lebih konsisten. Penerapannya dimulai dari proses bisnis yang memang membutuhkan perbaikan."],
+    ["Proses bisnis apa yang bisa diotomasi?","Contohnya pencatatan dan klasifikasi leads, notifikasi, pengingat follow-up, pemrosesan dokumen, ringkasan informasi, serta perpindahan data antar-aplikasi. Kelayakannya bergantung pada alur dan tools yang digunakan."],
+    ["Apakah semua otomasi harus menggunakan AI?","Tidak. Aturan dan integrasi biasa sering lebih tepat untuk proses yang sudah jelas. AI digunakan ketika pemahaman bahasa atau pengolahan informasi memberi manfaat yang terukur."],
+    ["Apakah workflow bisa terhubung dengan aplikasi yang sudah digunakan?","Integrasi dapat dipertimbangkan berdasarkan ketersediaan API, konektor, izin akses, dan batas teknis masing-masing aplikasi. Kesiapan integrasi diperiksa sebelum implementasi."],
+    ["Apakah layanan ini cocok untuk UMKM?","Bisa. Prioritasnya bukan membuat sistem yang rumit, melainkan memilih satu atau beberapa proses berulang yang paling menghambat pekerjaan dan layak diperbaiki."],
+    ["Bagaimana mengukur keberhasilan otomasi?","Ukur perubahan waktu proses, jumlah langkah manual, kecepatan tindak lanjut, tingkat kesalahan, dan konsistensi hasil. Indikator dipilih sesuai masalah awal bisnis."]
   ],
   related:{href:"/layanan/digital-advertising/",label:"Digital Advertising",description:"Hubungkan aktivitas iklan dengan proses penerimaan leads, tindak lanjut, dan evaluasi hasil."},
-  ctaTitle:"Cari tahu proses mana yang paling layak dirapikan lebih dulu.",
-  ctaText:"Diskusikan hambatan operasional, aktivitas pemasaran, dan peluang otomasi bisnis Anda.",
-  waMessage:"Halo KetemuTerus, saya ingin konsultasi Growth & Automation untuk bisnis saya."
+  ctaTitle:"Mulai dari satu workflow yang paling menyita waktu.",
+  ctaText:"Diskusikan proses berulang, hambatan operasional, dan peluang AI automation yang realistis untuk bisnis Anda.",
+  waMessage:"Halo KetemuTerus, saya ingin konsultasi AI Automation untuk workflow dan operasional bisnis saya."
 };
 
 function SectionHeading({eyebrow,title,description}:{eyebrow:string;title:string;description:string}) {
